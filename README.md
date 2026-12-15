@@ -16,6 +16,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0198-house-robber](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0198-house-robber/) | Medium |
+| [0304-range-sum-query-2d-immutable](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0321-create-maximum-number](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0322-coin-change](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -151,6 +152,7 @@
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -220,6 +222,7 @@
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0079-word-search](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0079-word-search/) | Medium |
+| [0304-range-sum-query-2d-immutable](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -244,6 +247,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0706-design-hashmap](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 ## Hash Function
 | Problem Name | Difficulty |
