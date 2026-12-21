@@ -14,14 +14,13 @@
  * }
  */
 class Solution {
-    public boolean st(TreeNode p,TreeNode q){
-        if((p==null && q==null) || (p!=null && q!=null)){
-            if((p==null && q==null)) return true;
-            return (p.val==q.val)&&(st(p.left,q.left) && st(p.right,q.right));
-        }
-        else return false;
+    public boolean solve(TreeNode p, TreeNode q){
+        if(p==null && q==null) return true;
+        else if((p==null && q!=null) || p!=null && q==null) return false;
+        if(p.val!=q.val) return false;
+        return (solve(p.left,q.left) && solve(p.right,q.right));
     }
     public boolean isSameTree(TreeNode p, TreeNode q) {
-        return st(p,q);
+        return solve(p,q);
     }
 }
