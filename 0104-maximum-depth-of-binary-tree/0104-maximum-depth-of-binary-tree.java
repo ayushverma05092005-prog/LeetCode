@@ -14,11 +14,11 @@
  * }
  */
 class Solution {
-    public int md(TreeNode root){
+    public int solve(TreeNode root){
         if(root==null) return 0;
-        return 1+Math.max(md(root.left),md(root.right));
+        return 1+Math.max(solve(root.left),solve(root.right));
     }
     public int maxDepth(TreeNode root) {
-        return md(root);
+        return solve(root);
     }
 }
