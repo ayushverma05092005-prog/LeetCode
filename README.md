@@ -72,6 +72,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0321-create-maximum-number](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
@@ -127,6 +128,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -140,6 +142,7 @@
 | [0101-symmetric-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
@@ -162,6 +165,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
