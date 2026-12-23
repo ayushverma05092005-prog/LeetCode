@@ -136,6 +136,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
@@ -175,6 +176,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0322-coin-change](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
