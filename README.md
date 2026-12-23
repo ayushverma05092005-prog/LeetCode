@@ -141,6 +141,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -158,6 +159,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -172,6 +174,7 @@
 | [0322-coin-change](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +192,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
