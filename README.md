@@ -152,6 +152,7 @@
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -181,6 +182,7 @@
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -232,6 +234,7 @@
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -278,6 +281,7 @@
 | [0257-binary-tree-paths](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0344-reverse-string](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
+| [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
@@ -334,6 +338,7 @@
 | [0113-path-sum-ii](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0257-binary-tree-paths](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
