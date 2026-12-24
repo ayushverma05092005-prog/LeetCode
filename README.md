@@ -122,6 +122,7 @@
 | [0078-subsets](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,6 +157,7 @@
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,6 +188,7 @@
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -207,6 +210,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -238,6 +242,7 @@
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
