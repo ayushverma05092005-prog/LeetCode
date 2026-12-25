@@ -93,6 +93,7 @@
 | [0050-powx-n](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
+| [0319-bulb-switcher](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0326-power-of-three/) | Easy |
 | [0509-fibonacci-number](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
@@ -369,4 +370,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
