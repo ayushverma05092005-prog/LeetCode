@@ -160,6 +160,7 @@
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
@@ -249,6 +250,7 @@
 | [0617-merge-two-binary-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
@@ -390,4 +392,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ayushverma05092005-prog/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
